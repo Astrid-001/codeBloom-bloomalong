@@ -1,0 +1,58 @@
+body {
+    background: linear-gradient(to right, #15aca3, #087db2);
+    margin: 25px;
+    align-item: left;
+}
+
+.hero {
+    background: white;
+    border: black 5px solid;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.logo {
+    background-color: white;
+    width: 30%;
+}
+
+.top {
+    font-size: 60px;
+    text-align: left;
+    margin-top: 3px;
+    font-weight: Bold;
+}
+
+.note {
+    font-size: 35px;
+    text-align: left;
+}
+
+span {
+    border-bottom: 4px #0ea4e4 solid;
+}
+
+.upper{
+    font-family: lucida calligraphy, cursive;
+    font-weight: Bold;
+    font-size: 40px;
+    margin-bottom: 0px;
+}
+
+.lower{
+    padding-top: 0px;
+}    
+
+.btn {
+    text-align: center;
+    font-size: 25px;
+    font-weight: Bold;
+    color: white;
+    align-items: left;
+    width: 40%;
+    height: 50px;
+    background: #0ea4e4;
+    border: 0px;
+    margin: 30px 0px 200px;
+}
+
